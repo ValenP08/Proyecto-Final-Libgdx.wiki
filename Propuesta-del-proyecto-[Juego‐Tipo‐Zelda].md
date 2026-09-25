@@ -17,3 +17,6 @@ El concepto del juego esta inspirado en juegos del estilo Zelda, mas específica
 
 ## Regiones
 - El objetivo sería tener 4 o 5 regiones, teniendo previsto tener como mínimo 3: **Bosque, Desierto, Nevado y por ultimo la zona final**.
+
+## INICIO
+- Constara con una pantalla de controles, que te lleva a una pantalla de inicio y de ahí al menú donde se puede elegir una opción, siendo: iniciar partida, cargar partida (en caso de haber guardado), opciones (controles y resolución) y salir.
